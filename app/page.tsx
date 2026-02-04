@@ -25,7 +25,7 @@ export default function Home() {
           ) : (<div>
             <InfiniteCarousel />
             <div className=" w-full flex flex-col items-center justify-center mt-[20px]">
-              <h1 className=" text-red-500 font-bold text-center text-[50px] lg:text-[80px]">GENGSONNFT</h1>
+              <h1 className=" text-red-500 font-bold text-center text-[50px] lg:text-[80px]">GENGSONETH</h1>
               <p className=" mb-[50px]">Get your whitelist by completing your quests</p>
 
               <Image
