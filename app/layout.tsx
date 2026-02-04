@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Saira_Stencil_One } from "next/font/google";
+
+const sairaStencil = Saira_Stencil_One({
+  subsets: ["latin"],
+  weight: "400", // only weight available
+  variable: "--font-saira-stencil",
+});
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,7 +32,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${sairaStencil.className} antialiased bg-black text-red-500`}
       >
         {children}
       </body>
